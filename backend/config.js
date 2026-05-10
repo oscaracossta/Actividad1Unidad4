@@ -2,7 +2,7 @@ const config = {
     db: {
         host: "localhost",
         user: "root",
-        password: "Milka2706",
+        password: "",
         database: "bdgestion",
         port: 3306,
         connectTimeout: 60000

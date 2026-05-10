@@ -96,8 +96,8 @@ function Menu() {
                     </Link>
                 }
 
-                {/*con esto ponemos el pdf de ayuda*/}
-                <Link to="/Acosta_Tse_Karen_UT2A4.pdf" target="_blank">
+              
+                <Link to="/oscar_pdf.pdf" target="_blank">
                     <Tooltip title="Abrir manual de usuario" arrow placement="right">
                         <ListItemButton>
                             <ListItemIcon sx={{color: 'secondary.main'}}>
